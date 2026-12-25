@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.lostsun.client.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["ClientWorldMixin", "TitleScreenMixin", "SplashMixin", "MusicTrackerMixin", "WorldRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

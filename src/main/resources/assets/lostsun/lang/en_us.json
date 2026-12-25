@@ -1,0 +1,21 @@
+{
+  "lostsun.screen.title": "Lost Sun Configuration",
+  "lostsun.screen.days": "Days before eternal night",
+  "lostsun.screen.phase_two": "Days before phase two",
+  "lostsun.screen.spawn": "Strobe chance (%%)",
+  "lostsun.screen.aggressive": "Aggressive share (%%)",
+  "lostsun.screen.save": "Save",
+  "lostsun.screen.cancel": "Cancel",
+  "lostsun.message.no_sleep": "You cannot sleep. Morning will never come.",
+  "lostsun.message.no_client": "Lost Sun must be installed on your client to open the menu.",
+  "item.lostsun.flashlight": "Flashlight",
+  "itemGroup.lostsun": "Lost Sun",
+  "entity.lostsun.strobe": "Strobe",
+  "lostsun.screen.phase_three": "Days before phase three",
+  "lostsun.screen.red": "Red strobe chance (%%)",
+  "lostsun.screen.stalker": "Stalker chance (%%)",
+  "lostsun.screen.demon": "Demon chance (%%)",
+  "entity.lostsun.red_strobe": "Red Strobe",
+  "entity.lostsun.stalker": "Stalker",
+  "entity.lostsun.demon": "Demon"
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["/~ ", "##G"],
+  "key": {
+    "/": { "item": "minecraft:stick" },
+    "~": { "item": "minecraft:string" },
+    "#": { "item": "minecraft:iron_ingot" },
+    "G": { "item": "minecraft:glass_pane" }
+  },
+  "result": { "item": "lostsun:flashlight" }
+}

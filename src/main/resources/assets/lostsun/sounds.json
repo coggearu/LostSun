@@ -1,0 +1,4 @@
+{
+  "theme": { "sounds": [{ "name": "lostsun:theme", "stream": true }] },
+  "drone": { "sounds": [{ "name": "lostsun:drone" }] }
+}
